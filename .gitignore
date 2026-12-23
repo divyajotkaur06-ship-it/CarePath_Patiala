@@ -1,0 +1,33 @@
+# Secrets and local configuration
+.env
+*.env.local
+.env.*.local
+backend/.dev_jwt_secret
+
+# Python
+backend/.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local databases (re-create with migrate + import + seed)
+*.db
+*.db-wal
+*.db-shm
+
+# Node / build output
+frontend/node_modules/
+frontend/dist/
+frontend/*.tsbuildinfo
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Excel lock files
+~$*.xlsx
+
+# Packaged delivery output
+delivery/

@@ -1,0 +1,249 @@
+{
+  "run_id": 1,
+  "status": "SUCCESS",
+  "started_at": "2026-11-02T15:17:17.102262+00:00",
+  "summary": {
+    "source_file": "Patiala_Hospitals_Verified.xlsx",
+    "source_sha256": "6f99f182e9d92af4399cb2c778d262826614145587bb7636c58694006c76430f",
+    "sheet_name": "Patiala Hospitals",
+    "other_sheets": [
+      "Verification Notes"
+    ],
+    "headers": [
+      "Hospital Name",
+      "Category",
+      "Specialist / Major Specialties",
+      "Address",
+      "District",
+      "State",
+      "Pincode",
+      "Telephone",
+      "Verification Source"
+    ],
+    "total_source_rows": 75,
+    "blank_rows_skipped": 1,
+    "blank_row_numbers": [
+      63
+    ],
+    "rows_without_name_skipped": 0,
+    "hospitals_in_file": 74,
+    "hospitals_created": 74,
+    "hospitals_updated": 0,
+    "hospitals_unchanged": 0,
+    "hospitals_skipped_manual_edit": 0,
+    "category_counts": {
+      "Government": 6,
+      "Private": 67,
+      "Unknown": 1
+    },
+    "categories_normalized": 29,
+    "unknown_categories": 1,
+    "raw_category_values": [
+      "Government",
+      "Govt",
+      "Private",
+      "Private ",
+      "Rajindra Hospital, Patiala+B9",
+      "private "
+    ],
+    "missing_specialty": 1,
+    "no_specific_specialty_linked": 2,
+    "multispeciality_flagged": 15,
+    "missing_address": 1,
+    "missing_telephone": 0,
+    "missing_pincode": 0,
+    "valid_source_urls": 19,
+    "source_values_not_url": 1,
+    "without_source_url": 55,
+    "canonical_specialties_in_taxonomy": 30,
+    "canonical_specialties_linked": 30,
+    "specialty_hospital_counts": {
+      "general-medicine": 25,
+      "general-surgery": 23,
+      "obstetrics-gynaecology": 15,
+      "orthopaedics": 15,
+      "dentistry": 14,
+      "paediatrics": 12,
+      "emergency-trauma": 11,
+      "urology": 11,
+      "ophthalmology": 10,
+      "cardiology": 7,
+      "critical-care": 7,
+      "neonatology": 7,
+      "neurology": 5,
+      "dermatology": 4,
+      "ent": 4,
+      "nephrology": 4,
+      "neurosurgery": 4,
+      "oncology": 4,
+      "plastic-surgery": 3,
+      "pulmonology": 3,
+      "fertility-ivf": 2,
+      "gastroenterology": 2,
+      "anaesthesiology": 1,
+      "ayurveda": 1,
+      "cardiothoracic-vascular-surgery": 1,
+      "diabetes-care": 1,
+      "laboratory-services": 1,
+      "physiotherapy": 1,
+      "psychiatry-mental-health": 1,
+      "rheumatology": 1
+    },
+    "hospital_specialty_links": 200,
+    "locality_counts": {
+      "Patiala": 67,
+      "Rajpura": 4,
+      "Not stated": 1,
+      "Samana": 1,
+      "Nabha": 1
+    },
+    "district_values": [
+      "Patiala"
+    ],
+    "warning_count": 13,
+    "info_count": 3,
+    "warnings_by_code": {
+      "ADDRESS_LABEL_REMOVED": 1,
+      "BLANK_ROW_SKIPPED": 1,
+      "BROAD_SPECIALTY_ONLY": 1,
+      "INVALID_CATEGORY": 1,
+      "MISSING_ADDRESS": 1,
+      "MISSING_SPECIALTY": 1,
+      "PHONE_LEADING_ZERO_POSSIBLY_LOST": 4,
+      "PINCODE_ADDRESS_MISMATCH": 1,
+      "SHARED_TELEPHONE": 2,
+      "SOURCE_NOT_URL": 1,
+      "UNUSUAL_PHONE_FORMAT": 2
+    }
+  },
+  "warnings": [
+    {
+      "severity": "WARNING",
+      "code": "INVALID_CATEGORY",
+      "source_row": 9,
+      "field": "category",
+      "message": "Category value is not a recognised Government/Private value; stored as Unknown with the raw value preserved.",
+      "raw_value": "Rajindra Hospital, Patiala+B9"
+    },
+    {
+      "severity": "INFO",
+      "code": "BROAD_SPECIALTY_ONLY",
+      "source_row": 17,
+      "field": "specialties",
+      "message": "Only a broad 'multispeciality' description is given; no specific departments could be linked.",
+      "raw_value": "multispeciality "
+    },
+    {
+      "severity": "WARNING",
+      "code": "SOURCE_NOT_URL",
+      "source_row": 19,
+      "field": "verification_source",
+      "message": "Verification source is not a web URL; no link will be shown.",
+      "raw_value": "Arihant hospital"
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_SPECIALTY",
+      "source_row": 24,
+      "field": "specialties",
+      "message": "Specialty/services text is blank.",
+      "raw_value": " "
+    },
+    {
+      "severity": "WARNING",
+      "code": "UNUSUAL_PHONE_FORMAT",
+      "source_row": 27,
+      "field": "telephone",
+      "message": "Telephone '0175222711' has 10 digits; stored exactly as found.",
+      "raw_value": "0175222711"
+    },
+    {
+      "severity": "INFO",
+      "code": "ADDRESS_LABEL_REMOVED",
+      "source_row": 33,
+      "field": "address",
+      "message": "Leading 'Address' label removed from the address text.",
+      "raw_value": "Address\nRamnagar, Rajpura, Patiala, Punjab"
+    },
+    {
+      "severity": "WARNING",
+      "code": "PHONE_LEADING_ZERO_POSSIBLY_LOST",
+      "source_row": 33,
+      "field": "telephone",
+      "message": "Telephone '1762520000' was stored as a number in the workbook; a leading 0 (STD code) may have been lost in the source. Stored exactly as found.",
+      "raw_value": "1762520000"
+    },
+    {
+      "severity": "WARNING",
+      "code": "MISSING_ADDRESS",
+      "source_row": 34,
+      "field": "address",
+      "message": "Address is missing; shown as 'Not listed' in the app.",
+      "raw_value": null
+    },
+    {
+      "severity": "WARNING",
+      "code": "UNUSUAL_PHONE_FORMAT",
+      "source_row": 47,
+      "field": "telephone",
+      "message": "Telephone '93577770999' has 11 digits; stored exactly as found.",
+      "raw_value": "93577770999"
+    },
+    {
+      "severity": "WARNING",
+      "code": "PHONE_LEADING_ZERO_POSSIBLY_LOST",
+      "source_row": 49,
+      "field": "telephone",
+      "message": "Telephone '1755018665' was stored as a number in the workbook; a leading 0 (STD code) may have been lost in the source. Stored exactly as found.",
+      "raw_value": "1755018665"
+    },
+    {
+      "severity": "WARNING",
+      "code": "PHONE_LEADING_ZERO_POSSIBLY_LOST",
+      "source_row": 58,
+      "field": "telephone",
+      "message": "Telephone '176522237' was stored as a number in the workbook; a leading 0 (STD code) may have been lost in the source. Stored exactly as found.",
+      "raw_value": "176522237"
+    },
+    {
+      "severity": "WARNING",
+      "code": "PHONE_LEADING_ZERO_POSSIBLY_LOST",
+      "source_row": 60,
+      "field": "telephone",
+      "message": "Telephone '1752218800' was stored as a number in the workbook; a leading 0 (STD code) may have been lost in the source. Stored exactly as found.",
+      "raw_value": "1752218800"
+    },
+    {
+      "severity": "WARNING",
+      "code": "PINCODE_ADDRESS_MISMATCH",
+      "source_row": 76,
+      "field": "pincode",
+      "message": "Address text contains PIN 147002 but the Pincode column says 147001. Both preserved; not auto-corrected.",
+      "raw_value": "Railway Station, Gurdwara,Dukhniwaran Sahib Road, Opposite State Collage Of Educatuion, Near Parssey Road,, Patiala, Punjab, 147002"
+    },
+    {
+      "severity": "WARNING",
+      "code": "SHARED_TELEPHONE",
+      "source_row": 45,
+      "field": "telephone",
+      "message": "Telephone 9779092255 is listed for more than one hospital (rows 45, 56).",
+      "raw_value": "9779092255"
+    },
+    {
+      "severity": "WARNING",
+      "code": "SHARED_TELEPHONE",
+      "source_row": 56,
+      "field": "telephone",
+      "message": "Telephone 9779092255 is listed for more than one hospital (rows 45, 56).",
+      "raw_value": "9779092255"
+    },
+    {
+      "severity": "INFO",
+      "code": "BLANK_ROW_SKIPPED",
+      "source_row": 63,
+      "field": null,
+      "message": "Completely blank row skipped.",
+      "raw_value": null
+    }
+  ]
+}
